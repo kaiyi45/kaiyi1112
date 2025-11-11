@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王曉明的個人簡介</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+        }
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 24px;
+            color: #2980b9;
+            cursor: pointer;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            display: none; /* 隱藏內容，直到被點擊顯示 */
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .active {
+            display: block; /* 顯示被選中的內容 */
+        }
+        .button {
+            background-color: #2980b9;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .button:hover {
+            background-color: #3498db;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>王曉明的個人簡介</h1>
+    </header>
+
+    <section>
+        <h2 onclick="toggleContent('basic-info')">基本信息</h2>
+        <p id="basic-info">姓名：王曉明<br>年齡：28<br>性別：男</p>
+
+        <h2 onclick="toggleContent('education')">學歷背景</h2>
+        <p id="education">畢業於國立台灣大學，主修資訊工程。</p>
+
+        <h2 onclick="toggleContent('skills')">專業技能</h2>
+        <p id="skills">熟練掌握 Python、JavaScript 和 HTML/CSS。擅長軟體開發與網站建設，並有多個成功的項目經驗。</p>
+
+        <h2 onclick="toggleContent('interests')">個人興趣</h2>
+        <p id="interests">熱愛編程、電影、閱讀和旅行。</p>
+
+        <h2 onclick="toggleContent('contact')">聯絡方式</h2>
+        <p id="contact">電子郵件：xiaoming@example.com<br>電話：+886 912 345 678</p>
+
+        <button class="button" onclick="alert('感謝您的瀏覽！')">聯繫我</button>
+    </section>
+
+    <footer>
+        <p>© 2025 王曉明 - 個人網站</p>
+    </footer>
+
+    <script>
+        function toggleContent(id) {
+            var element = document.getElementById(id);
+            if (element.classList.contains('active')) {
+                element.classList.remove('active');
+            } else {
+                element.classList.add('active');
+            }
+        }
+    </script>
+
+</body>
+</html>
